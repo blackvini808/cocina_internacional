@@ -22,10 +22,10 @@ session_start();
         <nav>
             <img src="../img/logo_white.png" class="logo">
             <ul>
-                <li><a href="#">Menú</a></li>
-                <li><a href="#">Reseñas</a></li>
-                <li><a href="#">Nosotros</a></li>
-                <li><a href="#">Contáctanos</a></li>
+                <li><a href="menu.php">Menú</a></li>
+                <li><a href="reseñas.php">Reseñas</a></li>
+                <li><a href="nosotros.php">Nosotros</a></li>
+                <li><a href="contacto.php">Contáctanos</a></li>
 
                 <?php if (isset($_SESSION["nombre_usuario"])): ?>
                     <!-- Si hay sesión activa -->
@@ -34,7 +34,7 @@ session_start();
                             <i class='bx bx-user'></i> <?php echo htmlspecialchars($_SESSION["nombre_usuario"]); ?>
                         </a>
                         <div class="dropdown-content">
-                            <a href="logout.php">Cerrar sesión</a>
+                            <a href="logout.php?redirect=<?php echo urlencode($_SERVER['REQUEST_URI']); ?>">Cerrar sesión</a>
                         </div>
                     </li>
 
@@ -70,7 +70,7 @@ session_start();
             <div class="footer-menu">
                 <ul class="f-menu">
                     <li><a href="index.php">Home</a></li>
-                    <li><a href="#">Menú</a></li>
+                    <li><a href="menu.php">Menú</a></li>
                     <li><a href="#">Reseñas</a></li>
                     <li><a href="#">Nosotros</a></li>
                     <li><a href="#">Contáctanos</a></li>
