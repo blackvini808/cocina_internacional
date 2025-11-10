@@ -56,8 +56,44 @@ session_start();
                             <img src="../img/Fårikål (1).jpeg" alt="image" class="card__img">
                             <div class="card__data">
                                 <span class="card__description">Fårikål</span>
-                                <h2 class="card__title">$345.00</h2>
-                                <a href="#" class="card__button">Leer más</a>
+                                <h2 class="card__title">$345.99</h2>    
+                                <a href="#" class="card__button" data-id="1001" data-tipo="platillo">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Brunost (1).jpeg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Brunost</span>
+                                <h2 class="card__title">$290.99</h2>
+                                <a href="#" class="card__button" data-id="1005" data-tipo="platillo">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Kjøttkaker (2).jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Kjøttkaker</span>
+                                <h2 class="card__title">$320.99</h2>
+                                <a href="#" class="card__button" data-id="1002" data-tipo="platillo">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Rakfisk (2).jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Rakfisk</span>
+                                <h2 class="card__title">$335.99</h2>
+                                <a href="#" class="card__button" data-id="1003" data-tipo="platillo">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Smalahove (1).jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Smalahove</span>
+                                <h2 class="card__title">$650.99</h2>
+                                <a href="#" class="card__button" data-id="1004" data-tipo="platillo">Leer más</a>
                             </div>
                         </article>
                     </div>
@@ -66,11 +102,47 @@ session_start();
                     <h2 class="menu-title">Postres</h2>
                     <div class="card__container">
                         <article class="card__article">
-                            <img src="../img/Fårikål (1).jpeg" alt="image" class="card__img">
+                            <img src="../img/Multekrem.jpg" alt="image" class="card__img">
                             <div class="card__data">
-                                <span class="card__description">Fårikål</span>
-                                <h2 class="card__title">$345.00</h2>
-                                <a href="#" class="card__button">Leer más</a>
+                                <span class="card__description">Multekrem</span>
+                                <h2 class="card__title">$300.00</h2>
+                                <a href="#" class="card__button" data-id="2001" data-tipo="postre">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Riskrem.jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Riskrem</span>
+                                <h2 class="card__title">$270.00</h2>
+                                <a href="#" class="card__button" data-id="2002" data-tipo="postre">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Kvæfjordkake.jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Kvæfjordkake</span>
+                                <h2 class="card__title">$320.00</h2>
+                                <a href="#" class="card__button" data-id="2003" data-tipo="postre">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Fastelavnsboller.jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Fastelavnsboller</span>
+                                <h2 class="card__title">$270.00</h2>
+                                <a href="#" class="card__button" data-id="2004" data-tipo="postre">Leer más</a>
+                            </div>
+                        </article>
+
+                        <article class="card__article">
+                            <img src="../img/Skolebrød.jpg" alt="image" class="card__img">
+                            <div class="card__data">
+                                <span class="card__description">Skolebrød</span>
+                                <h2 class="card__title">$270.00</h2>
+                                <a href="#" class="card__button" data-id="2005" data-tipo="postre">Leer más</a>
                             </div>
                         </article>
                     </div>
@@ -108,6 +180,22 @@ session_start();
             </div>
         </div>
     </footer>
+
+    <div id="overlay" class="overlay">
+        <div class="popup">
+            <div class="popup-logo">
+                <img src="../img/logo_black_alt.png" alt="Logo Boreal">
+            </div>
+
+            <h2 id="popup-nombre"></h2>
+            <p><strong>Ingredientes:</strong></p>
+            <p id="popup-ingredientes"></p>
+            <p><strong>Presentación:</strong></p>
+            <p id="popup-preparacion"></p>
+        </div>
+    </div>
+
+    <script src="../js/menu.js"></script>
 </body>
 
 </html>
