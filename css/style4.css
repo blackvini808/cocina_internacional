@@ -1,0 +1,454 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Momo Trust Display", sans-serif;
+}
+html, body {
+  overflow-x: hidden;
+  height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+  flex: 1;
+}
+
+/* --- FUENTES PT SANS --- */
+.pt-sans-regular {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-sans-bold {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.pt-sans-regular-italic {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.pt-sans-bold-italic {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.momo-trust-display-regular {
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* --- SCROLLBAR ESTILOS --- */
+::-webkit-scrollbar{
+    width: 6px;
+}
+::-webkit-scrollbar-track{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 8px 0 0 rgba(0, 0, 0, 0.37);
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(85, 85, 85);
+    border-radius: 20px;
+    transition: .4s ease-in-out;
+}
+::-webkit-scrollbar-thumb:hover{
+    background-color: #949494;
+}
+
+/* --- navegación --- */
+nav {
+  background-color: rgb(10, 15, 14);
+  width: 100%; /* ocupa todo el ancho */
+  padding: 26px 0;
+}
+
+.nav-container {
+  width: 95%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+    width: 400px;
+    cursor: pointer;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+nav ul li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background-color: #af5c2b;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s ease-in-out;
+}
+
+nav ul li:hover::after {
+    width: 100%;
+}
+/* --- contenido del banner --- */
+.contenido {
+    background-color: #ffffff;
+    background-image: radial-gradient(circle at center center, #f7f7f7, #ffffff), repeating-radial-gradient(circle at center center, #f7f7f7, #f7f7f7, 7px, transparent 14px, transparent 7px);
+    background-blend-mode: multiply;
+    width: 100%;
+    padding: 60px 0; /* Separación del nav y footer */
+    display: flex;
+    justify-content: center;
+}
+
+.section_all {
+    padding: 80px 60px; /* más margen a los lados */
+    width: 100%;
+}
+
+/* --- TÍTULOS --- */
+.about-title-wrapper {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.about-title span {
+    color: #af5c2b;
+}
+
+.about-subtitle {
+    max-width: 600px;
+    margin: 10px auto;
+    color: #555;
+    font-size: 15px;
+}
+
+/* --- FILA PRINCIPAL --- */
+.about-row {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-col {
+    flex: 1;
+    padding-left: 20px; /* mueve texto a la derecha */
+}
+
+/* separación entre párrafos */
+.about-col p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* encabezado */
+.about-heading {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* --- IMAGEN PRINCIPAL --- */
+.about-main-img {
+    width: 420px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 14px;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+/* HOVER Imagen */
+.about-main-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* --- TARJETAS DE ABAJO --- */
+.about-cards-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.about-card {
+    flex: 1;
+    max-width: 320px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform .35s ease, box-shadow .35s ease;
+    cursor: pointer;
+}
+
+/* HOVER Cards */
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+/* iconos */
+.about-card-icon {
+    font-size: 32px;
+    color: #af5c2b;
+    margin-bottom: 15px;
+    transition: transform .3s ease, color .3s ease;
+}
+
+/* icon hover */
+.about-card:hover .about-card-icon {
+    transform: scale(1.1);
+    color: #d47338;
+}
+
+/* textos card */
+.about-card h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* --- FOOTER --- */
+footer {
+    background: rgb(10, 15, 14);
+    width: 100%;
+    padding-top: 40px;
+    color: #fff;
+}
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 2.1rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    line-height: 3rem;
+}
+
+.footer-content p {
+    max-width: 500px;
+    margin: 10px auto;
+    line-height: 28px;
+    font-size: 14px;
+    color: #cacdd2;
+}
+
+.socials {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0 3rem 0;
+    padding: 0;
+}
+
+.socials li {
+    margin: 0 10px;
+}
+
+.socials a {
+    text-decoration: none;
+    color: #fff;
+    border: 1.1px solid white;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.socials a i {
+    font-size: 1.1rem;
+    width: 20px;
+    transition: color .4s ease-in-out;
+}
+
+.socials a:hover i {
+    color: #99c6d4;
+}
+
+.footer-bottom {
+    background: rgb(10, 15, 14);
+    width: 100%;
+    padding: 20px 0 40px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    word-spacing: 2px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.footer-bottom p a {
+    color: #af5c2b;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.footer-menu ul {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-menu ul li a {
+    color: #cfd2d6;
+    text-decoration: none;
+    transition: .4s ease-in-out;
+}
+
+.footer-menu ul li a:hover {
+    color: #af5c2b;
+}
+
+/* Estilo del dropdown del usuario */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dropbtn i {
+    font-size: 18px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    min-width: 180px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    z-index: 10;
+    text-align: left;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px 16px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    color: #af5c2b;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- CONTACTO --- */
+.contact-wrapper {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+.contact-item i {
+    font-size: 26px;
+    color: #af5c2b;
+}
+
+/* mapa */
+.contact-map {
+    margin: 20px 0;
+}
+
+/* dirección */
+.contact-address {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #444;
+}
+
+
