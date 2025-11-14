@@ -123,9 +123,15 @@ session_start();
                 <ul class="f-menu">
                     <li><a href="index.php">Home</a></li>
                     <li><a href="menu.php">Menú</a></li>
+<<<<<<< HEAD
                     <li><a href="reseñas.php">Reseñas</a></li>
                     <li><a href="nosotros.php">Nosotros</a></li>
                     <li><a href="contacto.php">Contáctanos</a></li>
+=======
+                    <li><a href="#">Reseñas</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+>>>>>>> b27144c5ad38ded3712246bfc76134dcd9419850
                 </ul>
             </div>
         </div>
